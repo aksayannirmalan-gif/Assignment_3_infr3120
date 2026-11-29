@@ -1,1 +1,1 @@
-module.exports={"URI":"mongodb://localhost:27017/grocerylist"}
+module.exports={URI: process.env.Assignment3}
