@@ -29,12 +29,21 @@
                                 <i class="fa-solid fa-pen-to-square"></i> Edit
                             </a>
                         </td>
+
                         <td class="text-center col-1">
                             <a href="/items/delete/<%= itemlist[count]._id%>"
-                                class="btn btn-delete">
+                                class="btn btn-delete"
+                                onclick="return confirm('are you sure to delete?');">
+                                <!--this asks for confirmation on 
+                                whither or not you want you want to
+                                delete a certain item in the list. 
+                                onclick runs the command after the
+                                button has been pressed -->
                                 <i class="fa-solid fa-trash"></i> Delete
                             </a>
                         </td>
+
+
                     <!--this allows the code to read the information inside 
                     the database and displays it-->
                     </tr>

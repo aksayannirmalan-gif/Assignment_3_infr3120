@@ -121,6 +121,8 @@ router.post('/edit/:id',async(req,res,next)=>{
 
 //deletes info
 router.get('/delete/:id',async(req,res,next)=>{
+
+    
     try{
         let id = req.params.id;
         Item.deleteOne({_id:id}).then(()=>{
