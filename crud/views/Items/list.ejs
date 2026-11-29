@@ -11,8 +11,12 @@
             <a href="/items/add" class="btn btn-add">
                 <i class="fa-solid fa-plus"></i> Add Product
             </a>
+            <!--creates the add product button
+            and redirects you to it's page-->
             <br><br>
+
             <table class="table table-bordered table-striped table-hover ">
+                <!--this class is responsible for making the table design-->
                 <tr>
                     <th class="text-center col-2">Product</th>
                     <th class="text-center col-1">Location</th>
@@ -23,11 +27,13 @@
                         <td class="text-center col-2"><%=itemlist[count].item%></td>
                         <td class="text-center col-1"><%=itemlist[count].location%></td>
                         <td class="text-center col-1"><%=itemlist[count].price%></td>
+                        <!--connects the variable to each row-->
                         <td class="text-center col-1">
                             <a href="/items/edit/<%= itemlist[count]._id%>"
                                 class="btn btn-edit">
                                 <i class="fa-solid fa-pen-to-square"></i> Edit
                             </a>
+                            <!--creates the edit button and re-directs you to the edit page-->
                         </td>
 
                         <td class="text-center col-1">
@@ -41,6 +47,7 @@
                                 button has been pressed -->
                                 <i class="fa-solid fa-trash"></i> Delete
                             </a>
+                            <!--creates the delete button-->
                         </td>
 
 

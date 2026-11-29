@@ -7,6 +7,8 @@
             <h1><%=title%></h1>
             <form class="form" method="post">
                 <div class="form-group">
+                    <!--asks for the name of the product 
+                    so it can add it-->
                     <label for="titleTextField"> Product Name</label>
                     <input type="text" class="form-control" id="titleTextField"
                     placeholder="Enter the Product name"
@@ -14,26 +16,39 @@
                 </div>
                 <br>
                 <div class="form-group">
+                    <!--asks where to buy the product
+                    so it can add it-->
                     <label for="locationTextField"> Product Location</label>
                     <input type="text" class="form-control" id="locationTextField"
                     placeholder="Enter where to buy product"
                     name="location" required>
                 </div>
+                <!--this makes text fields, placeholders,
+                 input area for the certain question-->
                 <br>
                 <div class="form-group">
+                    <!--asks for the price of the product
+                    so it can add it-->
                     <label for="priceTextField"> Product Price</label>
                     <input type="text" class="form-control" id="priceTextField"
                     placeholder="Enter cost of product"
                     name="price" required>
                 </div>
+                <!--this makes text fields, placeholders,
+                 input area for the certain question-->
+
                 <br>
                 <button class="btn btn-primary" type="submit">
                     <i class="fa-solid fa-check"></i> Submit
                 </button>
+                <!--creates the submit button-->
                 <a href="/items" class="btn btn-warning">
                     <i class="fa-solid fa-arrow-rotate-left"></i> Cancel
                 </a>
+            <!--creates the cancel button which returns 
+            you to the List page using  a href "/items"-->
             </form>
+            
         </div>
     </div>
 </div>
